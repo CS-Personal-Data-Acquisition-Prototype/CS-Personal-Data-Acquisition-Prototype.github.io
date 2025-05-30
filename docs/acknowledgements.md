@@ -82,7 +82,7 @@ UI Crate
 
 ---
 
-### Morgan ***REMOVED***
+### Morgan
 **Responsibilities:**<br>
 Team Meeting Organizer<br>
 Database Schema<br>
@@ -92,5 +92,4 @@ Project Website
 
 **Contact Information**<br>
 [***REMOVED***m@oregonstate.edu](mailto:***REMOVED***m@oregonstate.edu)<br>
-[GitHub@Statdk](https://github.com/Statdk)
 
